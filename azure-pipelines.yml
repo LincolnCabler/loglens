@@ -7,7 +7,8 @@ pr:
 - main
 
 pool:
-  vmImage: ubuntu-latest
+  # Pinned so the runner OS changes only when we choose (ubuntu-latest is moving to Ubuntu 26).
+  vmImage: ubuntu-24.04
 
 variables:
   pesterVersion: '6.2.0'
